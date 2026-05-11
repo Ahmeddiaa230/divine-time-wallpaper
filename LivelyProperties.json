@@ -1,0 +1,7 @@
+{
+  "birthdate": {
+    "title": "تاريخ الميلاد (YYYY-MM-DD)",
+    "type": "textbox",
+    "value": "1995-01-01"
+  }
+}

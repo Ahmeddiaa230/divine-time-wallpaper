@@ -1,0 +1,9 @@
+{
+  "AppVersion": "1.0.0",
+  "Title": "Divine Age Scale",
+  "Desc": "عداد العمر بالمقياس الإلهي، حيث 1000 سنة بشرية تساوي يوماً واحداً.",
+  "Author": "Divine Time",
+  "License": "Free",
+  "Type": 1,
+  "IsAbsolute": false
+}
